@@ -1,0 +1,108 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: #0a0a0a;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.button-primary {
+    background-color: #000000;
+    color: #00ffcc;
+    padding: 0.85rem 1.6rem;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 12px rgba(0, 255, 204, 0.5);
+}
+
+.button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.8);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #00ffcc, #00ffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Particle background */
+.particle-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: rgba(0, 255, 204, 0.3);
+    border-radius: 50%;
+    animation: moveParticle linear infinite;
+    top: 50%;
+    left: 50%;
+}
+
+@keyframes moveParticle {
+    0% {
+        transform: translate(0,0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(calc(var(--x, 100px)), calc(var(--y, 100px))) scale(0.1);
+        opacity: 0;
+    }
+}
+
+section#features div div {
+    background: #0a0a0a;
+    padding: 2rem;
+    border-radius: 12px;
+    color: #ffffff;
+    width: 100%;
+    box-shadow: 0 8px 30px rgba(0, 255, 204, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section#features div div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 255, 204, 0.3);
+}
+
+code {
+    display: inline-block;
+    margin-top: 0.5rem;
+    background: #0a0a0a;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    color: #00ffcc;
+    font-family: 'Fira Code', monospace;
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 4rem 1rem !important;
+    }
+
+    .button-primary {
+        width: 100%;
+        text-align: center;
+    }
+}
