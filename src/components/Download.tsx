@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function Download() {
     const jarUrl = "https://github.com/copycraft/DimensionExpander/releases/download/v1.0/DimensionExpander.jar";
 

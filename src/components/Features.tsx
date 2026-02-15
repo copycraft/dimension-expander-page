@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function Features() {
     const featureList = [
         "Start in 1D, expand into 2D",
